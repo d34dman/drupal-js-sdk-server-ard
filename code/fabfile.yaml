@@ -1,0 +1,37 @@
+name: drupal-js-sdk-server
+
+needs:
+  - ssh
+  - docker
+  - msyql
+  - scotty
+  - composer
+  - files
+  - drush
+
+requires: 2.0
+
+
+hosts:
+  d34dman.com:
+    host: d34dman.com
+    user: d34d
+    port: 2233
+    type: dev
+    info:
+      description: Drupal JS SDK Server
+      publicUrl: https://nginx.drupal-js-sdk-app.scotty.d34dman.com/
+      category:
+        id: public-demo
+        label: Public Demo
+    rootFolder: /app/web
+    siteFolder: /app/web/sites/default
+    filesFolder: /app/web/sites/default/files
+    backupFolder: /app/web/sites/default/backups
+    supportsInstalls: true
+    supportsCopyFrom: true
+    docker:
+    database:
+    scripts:
+    sshTunnel:
+    
